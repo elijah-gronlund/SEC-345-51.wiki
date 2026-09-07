@@ -4,6 +4,7 @@
 
 Is it a bad decision to not go to central management for an anti-virus software?
 Not having central management/not being able to force updates allow for zero days to be exploited for longer without knowledge by the company. However, it is important to take into consideration the money and resources it takes to implement central management.
+
 ---
 
 [Decision Quality Slides](https://docs.google.com/presentation/d/1ySxa4X4x9mNOIFPX2TbDPDJxIU9XUpbwdU5OnJN08dY/edit?usp=sharing)
